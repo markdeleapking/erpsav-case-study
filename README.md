@@ -2,7 +2,7 @@
 
 **The cost recovery ERP. It finds money a business already overpaid and helps get it back.**
 
-[Live site](https://erpsav.com) · Built and run by [Mark DeLeap King](https://github.com/markdeleap-king)
+[Live site](https://erpsav.com) · [Three minute film](https://youtu.be/yYIJgHTZBlg) · Built and run by [Mark King](https://markdeleapking.com)
 
 ![ERPSav home page](screenshots/desktop.png)
 
@@ -17,6 +17,12 @@ Businesses lose money in places nobody has time to check: duplicate supplier pay
 - **Connectors** for accounting and payment systems, with credentials sealed at rest.
 - **Cases, not reports.** Every finding becomes a case with a letter ready to send, and it stays open until the money lands.
 - **Built for teams and advisers.** Multiple entities and currencies, agency workspaces, roles, two-step sign-in with recovery codes, and a referral partner programme.
+
+## Watch it
+
+A three minute film on how an import turns into money found and recovered.
+
+<a href="https://youtu.be/yYIJgHTZBlg"><img src="screenshots/film.jpg" alt="ERPSav film on YouTube" width="640"></a>
 
 ## Architecture
 
@@ -54,4 +60,4 @@ Next.js (App Router) · TypeScript · Postgres · Stripe Billing with multi-curr
 
 ---
 
-<sub>The product source is private. This repository documents the product and the engineering decisions behind it. © 2026 CloudVerg LLC. All rights reserved.</sub>
+<sub>The product source is private. This repository documents the product and the engineering decisions behind it. © 2026 [CloudVerg](https://cloudverg.com/) LLC. All rights reserved.</sub>
