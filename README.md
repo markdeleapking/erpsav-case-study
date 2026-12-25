@@ -2,7 +2,7 @@
 
 **The cost recovery ERP. It finds money a business already overpaid and helps get it back.**
 
-[Live site](https://erpsav.com) · [Three minute film](https://youtu.be/yYIJgHTZBlg) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://erpsav.com) · [Three minute film](https://youtu.be/yYIJgHTZBlg) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
 ![ERPSav home page](screenshots/desktop.png)
 
